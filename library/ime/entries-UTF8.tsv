@@ -1,0 +1,155 @@
+読み	変換結果	説明
+しーしーぴーぴー	#include "c_cpp.h"	ライブラリ全部を読み込む
+しーらいぶらり	#include "c_cpp.h"	ライブラリ全部を読み込む
+しーすたんだーど	#include <stdio.h>	標準入出力
+しーめもり	#include <stdlib.h>	動的メモリ・標準関数
+しーもじれつ	#include <string.h>	標準の文字列関数
+しーめいん	int main(void){ return 0; }	mainのひな形
+しーふぉー	for (int i = 0; i < n; i++) { }	0からn未満の繰り返し
+しーわいる	while (condition) { }	条件による繰り返し
+しーいふ	if (condition) { }	条件分岐
+しーにゅうりょく	scanf("%d", &n);	整数の入力
+しーにこにゅうりょく	scanf("%d %d", &n, &q);	整数2個の入力
+しーしゅつりょく	printf("%d\n", x);	整数の表示
+しーごうけいしゅつりょく	printf("%lld\n", answer);	long longの表示
+しーもじしゅつりょく	printf("%s\n", s.c_str());	CStringの表示
+しーかいほう	free(p);	自分で確保した領域を解放
+しーかくほ	int *a = malloc(sizeof(int) * n);	int配列の動的確保。失敗確認は別途行う
+ぷらいおりてぃーきゅー	PRIORITY_QUEUE(pq2);	独立した最大ヒープ。mainの外で宣言
+ぷらいおりてぃきゅー	PRIORITY_QUEUE(pq2);	長音なしの読みでも宣言
+しーひーぷ	PRIORITY_QUEUE(pq2);	独立した最大ヒープ。mainの外で宣言
+さいしょうひーぷ	PRIORITY_QUEUE_MIN(smallest);	独立した最小ヒープ。mainの外で宣言
+べくたー	VECTOR(v);	intの動的配列。mainの外で宣言
+べくたーだぶる	VECTOR_OF(double, weights);	doubleの動的配列。mainの外で宣言
+べくたーこうぞうたい	VECTOR_OF(Monster, monsters);	Monster型の動的配列。型定義後にmainの外で宣言
+すとりんぐ	STRING(s);	動的文字列。mainの外で宣言
+すたっく	STACK(st);	スタック。mainの外で宣言
+きゅー	QUEUE(q);	FIFOキュー。mainの外で宣言
+りすと	LIST(lst);	双方向リスト。mainの外で宣言
+せっと	SET(t);	二分探索木の集合。mainの外で宣言
+ぎょうれつ	MATRIX(m);	動的2次元配列。mainの外で宣言
+ひーぷついか	pq.push(x);	最大ヒープへ追加
+ひーぷさいだい	pq.top()	先頭の最大値を見る
+ひーぷさくじょ	pq.pop();	最大値を削除。戻り値はvoid
+ひーぷようそすう	pq.size()	要素数
+ひーぷから	pq.empty()	空かどうか
+ひーぷりせっと	pq.clear();	空にする
+ひーぷはんぶん	int x = pq.top(); pq.pop(); pq.push(x / 2);	最大値を半分にして戻す
+ひーぷじゅんばん	while(!pq.empty()){printf("%d ",pq.top());pq.pop();}	大きい順に取り出して表示
+べくたーついか	v.push_back(x);	末尾に追加
+べくたーさくじょ	v.pop_back();	末尾を削除
+べくたーさんしょう	v.at(i)	添字iの値を見る
+べくたーかきかえ	v.set(i, x);	添字iを書き換える
+べくたーせんとう	v.front()	先頭の値
+べくたーまつび	v.back()	末尾の値
+べくたーようそすう	v.size()	要素数
+べくたーから	v.empty()	空かどうか
+べくたーりせっと	v.clear();	要素数を0にする
+べくたーかいほう	v.destroy();	確保したメモリも解放
+べくたーよやく	v.reserve(n);	容量を確保
+べくたーりさいず	v.resize(n, 0);	要素数をnへ。追加部分は0
+べくたーうめる	v.assign(n, 0);	n個の0へ置き換える
+べくたーそうにゅう	v.insert(i, x);	添字iに挿入
+べくたーいちさくじょ	v.erase(i);	添字iを削除
+べくたーでーた	v.data()	内部配列のポインタ
+べくたーびぎん	v.begin()	先頭のポインタ
+べくたーえんど	v.end()	末尾の1つ先
+べくたーそーと	sort(v.begin(), v.end());	昇順に並べ替える
+べくたーぎゃくじゅん	reverse(v.begin(), v.end());	逆順にする
+べくたーごうけい	accumulate(v.begin(), v.end(), 0)	long longで合計
+べくたーじゅんかい	for(int *it=v.begin();it!=v.end();it++){ }	全要素をポインタでたどる
+もじれつだいにゅう	s.assign("text");	文字列をコピー
+もじれつれんけつ	s.append("text");	末尾に連結
+もじれつながさ	s.size()	バイト数
+もじれつしーすとりんぐ	s.c_str()	終端文字付きの文字列
+もじれつさんしょう	s.at(i)	1文字を見る
+もじれつかきかえ	s.set(i, 'A');	1文字を書き換える
+もじれつついか	s.push_back('A');	末尾に1文字追加
+もじれつさくじょ	s.pop_back();	末尾の1文字を削除
+もじれつひかく	s.compare("text")	等しければ0
+もじれつあいまいひかく	s.equals_ignore_case("text")	ASCIIの大小文字を無視して比較
+もじれつけんさく	s.find("text")	部分文字列を探す。なければCCPP_NPOS
+もじれつみつからない	CCPP_NPOS	見つからない場合の値
+もじれつそうにゅう	s.insert(pos, "text");	指定位置へ挿入
+もじれつはんいさくじょ	s.erase(pos, count);	指定範囲を削除
+もじれつおきかえ	s.replace(pos, count, "text");	指定範囲を置き換える
+もじれつきりだし	char *part = s.substr(pos, count);	部分文字列。後でfree(part)が必要
+もじれつおおもじ	s.to_upper();	ASCIIを大文字へ
+もじれつこもじ	s.to_lower();	ASCIIを小文字へ
+もじれつかいぶん	s.is_palindrome()	回文かどうか
+もじれつぎゃくじゅん	s.reverse();	文字列を逆順へ
+もじれつりせっと	s.clear();	空文字列にする
+もじれつかいほう	s.destroy();	確保したメモリを解放
+すたっくついか	st.push(x);	追加
+すたっくさいご	st.top()	最後の値を見る
+すたっくさくじょ	st.pop();	最後の値を削除
+すたっくから	st.empty()	空かどうか
+すたっくようそすう	st.size()	要素数
+すたっくりせっと	st.clear();	空にする
+すたっくかいほう	st.destroy();	メモリを解放
+きゅーついか	q.push(x);	末尾へ追加
+きゅーせんとう	q.front()	最初の値を見る
+きゅーまつび	q.back()	最後の値を見る
+きゅーさくじょ	q.pop();	先頭を削除
+きゅーから	q.empty()	空かどうか
+きゅーようそすう	q.size()	要素数
+きゅーりせっと	q.clear();	空にする
+きゅーかいほう	q.destroy();	メモリを解放
+りすとせんとうついか	lst.push_front(x);	先頭へ追加
+りすとまつびついか	lst.push_back(x);	末尾へ追加
+りすとせんとうさくじょ	lst.pop_front();	先頭を削除
+りすとまつびさくじょ	lst.pop_back();	末尾を削除
+りすとけんさく	lst.find(x)	一致ノードを探す
+りすとそうにゅう	lst.insert(position, x);	ノードの直前へ挿入
+りすとさくじょ	lst.erase(position);	指定ノードを削除
+りすとあたいさくじょ	lst.remove(x);	一致する値を全て削除
+りすとぎゃくじゅん	lst.reverse();	順序を逆転
+りすとようそすう	lst.size()	要素数
+りすとじゅんかい	for(CCppListNode *p=lst.begin();p;p=p->next){ }	ノードを順にたどる
+りすとかいほう	lst.destroy();	全ノードを解放
+せっとついか	t.insert(x);	重複しない値を追加
+せっとさくじょ	t.erase(x);	値を削除
+せっとそんざい	t.contains(x)	値があるか
+せっとけんさく	t.find(x)	一致ノードを探す
+せっとようそすう	t.size()	要素数
+せっとから	t.empty()	空かどうか
+せっとろわーばうんど	t.lower_bound(x)	x以上の最小ノード
+せっとあっぱーばうんど	t.upper_bound(x)	xより大きい最小ノード
+せっとせんこうじゅん	t.preorder(visit);	先行順巡回
+せっとちゅうかんじゅん	t.inorder(visit);	中間順巡回
+せっとこうこうじゅん	t.postorder(visit);	後行順巡回
+せっとかいほう	t.destroy();	全ノードを解放
+ぎょうれつさいず	m.resize(rows, cols, 0);	行数・列数を設定
+ぎょうれつさんしょう	m.at(row, col)	要素を見る
+ぎょうれつかきかえ	m.set(row, col, x);	要素を書き換える
+ぎょうれつぎょう	m.row(i)	行の先頭のポインタ
+ぎょうれつぎょうすう	m.rows()	行数
+ぎょうれつれつすう	m.cols()	列数
+ぎょうれつかいほう	m.destroy();	確保領域を解放
+そーと	sort(a, a + n);	昇順ソート
+こうじゅんそーと	sort_desc(a, a + n);	降順ソート
+あんていそーと	stable_sort(a, a + n);	マージソート
+そうにゅうそーと	insertion_sort(a, a + n);	挿入ソート
+ばぶるそーと	bubble_sort(a, a + n);	バブルソート
+せんたくそーと	selection_sort(a, a + n);	選択ソート
+ばけっとそーと	bucket_sort(a, a + n, max_value);	0以上の指定範囲でバケットソート
+にぶんたんさく	binary_search(a, a + n, x)	昇順配列に存在するかをboolで返す
+ろわーばうんど	lower_bound(a, a + n, x)	x以上の最初の位置
+あっぱーばうんど	upper_bound(a, a + n, x)	xより大きい最初の位置
+せんけいたんさく	find(a, a + n, x)	最初の一致位置
+こすう	count(a, a + n, x)	一致する個数
+はんいごうけい	accumulate(a, a + n, 0)	long longで合計
+はんいうめる	fill(a, a + n, value);	指定範囲を同じ値で埋める
+れんばん	iota(a, a + n, 0);	0からの連番で埋める
+ぎゃくじゅん	reverse(a, a + n);	範囲を逆順にする
+はんいこぴー	copy(a, a + n, b);	範囲を別の配列へコピー
+ちょうふくじょきょ	int *end = unique(a, a + n);	連続する重複を圧縮
+はんいじょきょ	int *end = remove_value(a, a + n, x);	指定値を除いた範囲へ圧縮
+ちかん	replace(a, a + n, old_value, new_value);	一致値を置換
+さいしょうち	min(a, b)	intの小さい方
+さいだいち	max(a, b)	intの大きい方
+さいしょうようそ	min_element(a, a + n)	最小値の位置
+さいだいようそ	max_element(a, a + n)	最大値の位置
+こうかん	swap(&a, &b);	intを交換
+さいだいこうやくすう	gcd(a, b)	最大公約数。引数は0以上のint
+さいしょうこうばいすう	lcm(a, b)	最小公倍数。戻り値はlong long
